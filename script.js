@@ -1,5 +1,5 @@
 const buttons = document.querySelectorAll('.btn');
-const tabs = document.querySelectorAll('.tabs');
+const tabs = document.querySelectorAll('.tab');
 
 buttons.forEach((btn, index) => {
    btn.addEventListener('click', () => {
@@ -10,9 +10,11 @@ buttons.forEach((btn, index) => {
 
     tabs.forEach((tab) => {
     tab.classList.remove('selected');
+    
+    console.log("tab" + index)
     })
 
     btn.classList.add('selected')
-    tabs[index].classList.add('selected')
+  tabs[index].classList.add('selected')
    })
 })
